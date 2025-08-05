@@ -1,0 +1,15 @@
+.container__table {
+    display: flex;
+    flex-direction: column;
+    min-width: 500px;
+    max-width: 700px;
+    min-height: 300px;
+    background-color: #E6E0F8; /* lavanda muy claro */
+    border: 1px solid #B7A3E0; /* lavanda suave */
+    padding: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(75, 59, 102, 0.1); /* sombra violeta suave */
+    margin: 20px auto;
+    width: 100%;
+}

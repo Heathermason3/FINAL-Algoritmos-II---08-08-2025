@@ -1,0 +1,93 @@
+/* Estilos del formulario */
+.form__container {
+    display: flex;
+    flex-direction: column;
+    min-width: 500px;
+    max-width: 700px;
+    min-height: 300px;
+    background-color: #E6E0F8; /* Lavanda muy claro */
+    border: 1px solid #B7A3E0; /* Lavanda suave */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 5px rgba(75, 59, 102, 0.1); /* Sombra suave violeta */
+}
+
+.form__header {
+    display: flex;
+    justify-content: space-between;
+    background-color: #D6CDEA; /* Lila claro */
+    padding: 15px;
+}
+
+.form__title {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #4B3B66; /* Violeta oscuro */
+}
+
+.form__icono-container {
+    text-align: right;
+}
+
+    .form__icono-container i {
+        color: #6A5599; /* Violeta medio */
+    }
+
+.form__image {
+    width: 30px;
+    height: auto;
+}
+
+.form__body {
+    display: grid;
+    grid-template-columns: min-content 1fr;
+    gap: 15px;
+    padding: 20px;
+    align-items: center;
+}
+
+    .form__body input {
+        padding: 10px;
+        border: none;
+        border-bottom: 1px solid #B7A3E0; /* Lavanda suave */
+        border-radius: 0;
+        background-color: transparent;
+        transition: border-color 0.3s ease-in-out;
+    }
+
+        .form__body input:focus {
+            outline: none;
+            border-color: #6A5599; /* Violeta medio al enfocar */
+            box-shadow: 0 0 5px rgba(106, 85, 153, 0.5); /* Sombra violeta */
+        }
+
+.form__buttons-container {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.form__input__button {
+    background-color: #6A5599; /* Violeta medio */
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: all 0.3s ease-in-out;
+}
+
+.form__input--submit:hover {
+    background-color: #4B3B66; /* Violeta oscuro */
+    box-shadow: 0px 5px 10px rgba(75, 59, 102, 0.4);
+}
+
+.form__input--reset {
+    background-color: #B7A3E0; /* Lavanda suave */
+    color: #4B3B66; /* Texto violeta oscuro para contraste */
+}
+
+    .form__input--reset:hover {
+        background-color: #9C87D7; /* Lavanda más oscuro */
+    }
